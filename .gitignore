@@ -1,0 +1,8 @@
+/aicommit
+*.log
+.DS_Store
+.idea/
+.vscode/
+dist/
+.env
+.env.local
